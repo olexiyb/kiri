@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Ponastavi na {pool}",
   "The default network moves on next restart.": "Privzeto omrežje se premakne ob naslednjem ponovnem zagonu.",
   "Up to {n} {size} network.": "Do {n} omrežje {size}.",
-  "Up to {n} {size} networks.": "Do {n} omrežij {size}."
+  "Up to {n} {size} networks.": "Do {n} omrežij {size}.",
+  "Plugins": "Vtičniki",
+  "Closed beta": "Zaprta beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Vtičniki so v zaprtem beta testiranju. Vklopite to možnost za prikaz Vtičnikov v Nastavitvah in uporabo nameščenih vtičnikov. Če kaj ne deluje, prijavite težavo.",
+  "Report a problem": "Prijavi težavo"
 }

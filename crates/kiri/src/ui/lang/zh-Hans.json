@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "重置为 {pool}",
   "The default network moves on next restart.": "默认网络将在下次重启时切换。",
   "Up to {n} {size} network.": "最多 {n} 个 {size} 网络。",
-  "Up to {n} {size} networks.": "最多 {n} 个 {size} 网络。"
+  "Up to {n} {size} networks.": "最多 {n} 个 {size} 网络。",
+  "Plugins": "插件",
+  "Closed beta": "封闭测试",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "插件目前处于封闭测试阶段。开启后会在设置中显示插件并启用已安装的插件。如果遇到任何问题，请向我们反馈。",
+  "Report a problem": "报告问题"
 }

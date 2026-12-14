@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Obnovit na {pool}",
   "The default network moves on next restart.": "Výchozí síť se přesune při příštím restartu.",
   "Up to {n} {size} network.": "Až {n} síť {size}.",
-  "Up to {n} {size} networks.": "Až {n} sítí {size}."
+  "Up to {n} {size} networks.": "Až {n} sítí {size}.",
+  "Plugins": "Zásuvné moduly",
+  "Closed beta": "Uzavřená beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Zásuvné moduly jsou v uzavřeném beta testování. Zapněte toto nastavení pro zobrazení modulu v Nastavení a používání nainstalovaných modulů. Pokud se něco pokazí, nahlaste to.",
+  "Report a problem": "Nahlásit problém"
 }

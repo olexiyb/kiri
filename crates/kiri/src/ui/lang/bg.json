@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Нулиране до {pool}",
   "The default network moves on next restart.": "Мрежата по подразбиране се премества при следващото рестартиране.",
   "Up to {n} {size} network.": "До {n} мрежа от тип {size}.",
-  "Up to {n} {size} networks.": "До {n} мрежи от тип {size}."
+  "Up to {n} {size} networks.": "До {n} мрежи от тип {size}.",
+  "Plugins": "Приставки",
+  "Closed beta": "Затворена бета",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Приставките са в затворен бета тест. Включете това, за да се показват Приставки в Настройки и да използвате инсталираните приставки. Ако нещо се повреди, моля съобщете.",
+  "Report a problem": "Докладвай проблем"
 }

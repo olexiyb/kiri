@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Atur ulang ke {pool}",
   "The default network moves on next restart.": "Jaringan default akan berpindah saat mulai ulang berikutnya.",
   "Up to {n} {size} network.": "Hingga {n} jaringan {size}.",
-  "Up to {n} {size} networks.": "Hingga {n} jaringan {size}."
+  "Up to {n} {size} networks.": "Hingga {n} jaringan {size}.",
+  "Plugins": "Plugin",
+  "Closed beta": "Beta tertutup",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Plugin sedang dalam pengujian beta tertutup. Aktifkan ini untuk menampilkan Plugin di Pengaturan dan menggunakan plugin terpasang. Jika ada yang bermasalah, harap laporkan.",
+  "Report a problem": "Laporkan masalah"
 }

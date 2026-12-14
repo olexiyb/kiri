@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "重設為 {pool}",
   "The default network moves on next restart.": "預設網路會在下次重新啟動時切換。",
   "Up to {n} {size} network.": "最多 {n} 個 {size} 網路。",
-  "Up to {n} {size} networks.": "最多 {n} 個 {size} 網路。"
+  "Up to {n} {size} networks.": "最多 {n} 個 {size} 網路。",
+  "Plugins": "外掛程式",
+  "Closed beta": "封閉測試",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "外掛程式目前處於封閉測試階段。開啟後會在設定中顯示外掛程式並使用已安裝的外掛程式。如果發生任何問題，請向我們回報。",
+  "Report a problem": "回報問題"
 }

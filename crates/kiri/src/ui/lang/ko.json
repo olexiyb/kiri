@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool}(으)로 재설정",
   "The default network moves on next restart.": "기본 네트워크는 다음 재시작 시 이동합니다.",
   "Up to {n} {size} network.": "최대 {n}개의 {size} 네트워크.",
-  "Up to {n} {size} networks.": "최대 {n}개의 {size} 네트워크."
+  "Up to {n} {size} networks.": "최대 {n}개의 {size} 네트워크.",
+  "Plugins": "플러그인",
+  "Closed beta": "비공개 베타",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "플러그인은 비공개 베타 테스트 중입니다. 설정에 플러그인을 표시하고 설치된 플러그인을 사용하려면 켜세요. 문제가 발생하면 신고해 주세요.",
+  "Report a problem": "문제 신고"
 }

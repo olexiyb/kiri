@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "ຣີເຊັດເປັນ {pool}",
   "The default network moves on next restart.": "ເຄືອຂ່າຍເລີ່ມຕົ້ນຈະຍ້າຍເມື່ອຣີສະຕາດຄັ້ງຕໍ່ໄປ.",
   "Up to {n} {size} network.": "ສູງສຸດ {n} ເຄືອຂ່າຍ {size}.",
-  "Up to {n} {size} networks.": "ສູງສຸດ {n} ເຄືອຂ່າຍ {size}."
+  "Up to {n} {size} networks.": "ສູງສຸດ {n} ເຄືອຂ່າຍ {size}.",
+  "Plugins": "ປລັກອິນ",
+  "Closed beta": "ເບຕ້າປິດ",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "ປລັກອິນຢູ່ໃນການທົດສອບເບຕ້າປິດ. ເປີດອັນນີ້ເພື່ອສະແດງປລັກອິນໃນການຕັ້ງຄ່າ ແລະ ໃຊ້ປລັກອິນທີ່ຕິດຕັ້ງໄວ້. ຖ້າມີບັນຫາ ກະລຸນາລາຍງານ.",
+  "Report a problem": "ລາຍງານບັນຫາ"
 }

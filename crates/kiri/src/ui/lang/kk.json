@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool} мәніне қайтару",
   "The default network moves on next restart.": "Әдепкі желі келесі қайта іске қосу кезінде ауысады.",
   "Up to {n} {size} network.": "{n} данаға дейін {size} желісі.",
-  "Up to {n} {size} networks.": "{n} данаға дейін {size} желісі."
+  "Up to {n} {size} networks.": "{n} данаға дейін {size} желісі.",
+  "Plugins": "Плагиндер",
+  "Closed beta": "Жабық бета",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Плагиндер жабық бета сынағында. Баптауларда Плагиндерді көрсету және орнатылған плагиндерді пайдалану үшін мұны қосыңыз. Бірдеңе бұзылса, хабарлаңыз.",
+  "Report a problem": "Мәселе туралы хабарлау"
 }

@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool} olaraq sıfırla",
   "The default network moves on next restart.": "Standart şəbəkə növbəti yenidən başlatmada köçürülür.",
   "Up to {n} {size} network.": "{n} ədədə qədər {size} şəbəkəsi.",
-  "Up to {n} {size} networks.": "{n} ədədə qədər {size} şəbəkəsi."
+  "Up to {n} {size} networks.": "{n} ədədə qədər {size} şəbəkəsi.",
+  "Plugins": "Plaginlər",
+  "Closed beta": "Qapalı beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Plaginlər qapalı beta sınağındadır. Ayarlarda Plaginləri göstərmək və quraşdırılmış plaginlərdən istifadə etmək üçün bunu açın. Nəsə pozularsa, lütfən bildirin.",
+  "Report a problem": "Problem bildir"
 }

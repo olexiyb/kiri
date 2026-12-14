@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "إعادة التعيين إلى {pool}",
   "The default network moves on next restart.": "تنتقل الشبكة الافتراضية عند إعادة التشغيل التالية.",
   "Up to {n} {size} network.": "حتى {n} شبكة من حجم {size}.",
-  "Up to {n} {size} networks.": "حتى {n} شبكات من حجم {size}."
+  "Up to {n} {size} networks.": "حتى {n} شبكات من حجم {size}.",
+  "Plugins": "الإضافات",
+  "Closed beta": "نسخة تجريبية مغلقة",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "الإضافات في مرحلة اختبار تجريبي مغلق. شغّل هذا الخيار لإظهار الإضافات في الإعدادات واستخدام الإضافات المثبتة. إذا تعطل أي شيء، يرجى الإبلاغ عنه.",
+  "Report a problem": "الإبلاغ عن مشكلة"
 }

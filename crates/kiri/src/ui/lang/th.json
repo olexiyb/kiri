@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "รีเซ็ตเป็น {pool}",
   "The default network moves on next restart.": "เครือข่ายเริ่มต้นจะย้ายเมื่อรีสตาร์ทครั้งถัดไป",
   "Up to {n} {size} network.": "ได้สูงสุด {n} เครือข่าย {size}",
-  "Up to {n} {size} networks.": "ได้สูงสุด {n} เครือข่าย {size}"
+  "Up to {n} {size} networks.": "ได้สูงสุด {n} เครือข่าย {size}",
+  "Plugins": "ปลั๊กอิน",
+  "Closed beta": "เบต้าแบบปิด",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "ปลั๊กอินอยู่ในช่วงทดสอบเบต้าแบบปิด เปิดตัวเลือกนี้เพื่อแสดงปลั๊กอินในการตั้งค่าและใช้งานปลั๊กอินที่ติดตั้งไว้ หากพบปัญหาโปรดแจ้งให้เราทราบ",
+  "Report a problem": "รายงานปัญหา"
 }

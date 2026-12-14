@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Auf {pool} zurücksetzen",
   "The default network moves on next restart.": "Das Standardnetzwerk wechselt beim nächsten Neustart.",
   "Up to {n} {size} network.": "Bis zu {n} {size}-Netzwerk.",
-  "Up to {n} {size} networks.": "Bis zu {n} {size}-Netzwerke."
+  "Up to {n} {size} networks.": "Bis zu {n} {size}-Netzwerke.",
+  "Plugins": "Plugins",
+  "Closed beta": "Geschlossene Beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Plugins befinden sich im geschlossenen Betatest. Aktiviere dies, um Plugins in den Einstellungen anzuzeigen und installierte Plugins zu nutzen. Wenn etwas nicht funktioniert, melde es bitte.",
+  "Report a problem": "Problem melden"
 }

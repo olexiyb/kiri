@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool} olarak sıfırla",
   "The default network moves on next restart.": "Varsayılan ağ bir sonraki yeniden başlatmada taşınır.",
   "Up to {n} {size} network.": "En fazla {n} adet {size} ağı.",
-  "Up to {n} {size} networks.": "En fazla {n} adet {size} ağı."
+  "Up to {n} {size} networks.": "En fazla {n} adet {size} ağı.",
+  "Plugins": "Eklentiler",
+  "Closed beta": "Kapalı beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Eklentiler kapalı beta testindedir. Ayarlar bölümünde Eklentileri göstermek ve yüklü eklentileri kullanmak için bunu açın. Bir şey bozulursa lütfen bildirin.",
+  "Report a problem": "Sorun bildir"
 }

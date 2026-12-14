@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Atstatyti į {pool}",
   "The default network moves on next restart.": "Numatytasis tinklas persikels kito paleidimo iš naujo metu.",
   "Up to {n} {size} network.": "Iki {n} {size} tinklo.",
-  "Up to {n} {size} networks.": "Iki {n} {size} tinklų."
+  "Up to {n} {size} networks.": "Iki {n} {size} tinklų.",
+  "Plugins": "Papildiniai",
+  "Closed beta": "Uždara beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Papildiniai yra uždaroje beta versijoje. Įjunkite tai, kad Nustatymuose būtų rodomi Papildiniai ir galėtumėte naudoti įdiegtus papildinius. Jei kas nors sugestų, praneškite.",
+  "Report a problem": "Pranešti apie problemą"
 }

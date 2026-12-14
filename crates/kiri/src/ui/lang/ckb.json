@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "گەڕاندنەوە بۆ {pool}",
   "The default network moves on next restart.": "تۆڕە بنەڕەتییەکە لە دەستپێکردنەوەی داهاتوودا دەگوازرێتەوە.",
   "Up to {n} {size} network.": "هەتا {n} تۆڕی {size}.",
-  "Up to {n} {size} networks.": "هەتا {n} تۆڕی {size}."
+  "Up to {n} {size} networks.": "هەتا {n} تۆڕی {size}.",
+  "Plugins": "پێوەکراوەکان",
+  "Closed beta": "بێتای داخراو",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "پێوەکراوەکان لە تاقیکردنەوەی بێتای داخراودان. ئەمە کارا بکە بۆ پیشاندانی پێوەکراوەکان لە ڕێکخستنەکان و بەکارهێنانی پێوەکراوە دامەزراوەکان. ئەگەر شتێک تێکچوو تکایە ڕاپۆرتی بکە.",
+  "Report a problem": "ڕاپۆرتکردنی کێشە"
 }

@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool} க்கு மீட்டமை",
   "The default network moves on next restart.": "அடுத்த மறுதொடக்கத்தில் இயல்புநிலை நெட்வொர்க் மாறும்.",
   "Up to {n} {size} network.": "அதிகபட்சம் {n} {size} நெட்வொர்க்.",
-  "Up to {n} {size} networks.": "அதிகபட்சம் {n} {size} நெட்வொர்க்குகள்."
+  "Up to {n} {size} networks.": "அதிகபட்சம் {n} {size} நெட்வொர்க்குகள்.",
+  "Plugins": "செருகுநிரல்கள்",
+  "Closed beta": "மூடிய பீட்டா",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "செருகுநிரல்கள் மூடிய பீட்டா சோதனையில் உள்ளன. அமைப்புகளில் செருகுநிரல்களைக் காட்டவும் நிறுவப்பட்டவற்றைப் பயன்படுத்தவும் இதை இயக்கவும். ஏதேனும் பழுதானால் புகாரளிக்கவும்.",
+  "Report a problem": "சிக்கலைப் புகாரளி"
 }

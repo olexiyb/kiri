@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool}-এ রিসেট করুন",
   "The default network moves on next restart.": "পরবর্তী রিস্টার্টে ডিফল্ট নেটওয়ার্ক সরানো হবে।",
   "Up to {n} {size} network.": "সর্বোচ্চ {n}টি {size} নেটওয়ার্ক।",
-  "Up to {n} {size} networks.": "সর্বোচ্চ {n}টি {size} নেটওয়ার্ক।"
+  "Up to {n} {size} networks.": "সর্বোচ্চ {n}টি {size} নেটওয়ার্ক।",
+  "Plugins": "প্লাগইন",
+  "Closed beta": "ক্লোজড বিটা",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "প্লাগইনগুলো ক্লোজড বিটা পরীক্ষায় রয়েছে। সেটিংসে প্লাগইন দেখাতে এবং ইনস্টল করা প্লাগইন ব্যবহার করতে এটি চালু করুন। কিছু ভেঙে গেলে অনুগ্রহ করে রিপোর্ট করুন।",
+  "Report a problem": "সমস্যা রিপোর্ট করুন"
 }

@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Ripristina a {pool}",
   "The default network moves on next restart.": "La rete predefinita si sposterà al prossimo riavvio.",
   "Up to {n} {size} network.": "Fino a {n} rete {size}.",
-  "Up to {n} {size} networks.": "Fino a {n} reti {size}."
+  "Up to {n} {size} networks.": "Fino a {n} reti {size}.",
+  "Plugins": "Plugin",
+  "Closed beta": "Beta chiusa",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "I plugin sono in beta chiusa. Attiva questa opzione per mostrare Plugin nelle Impostazioni e usare i plugin installati. Se qualcosa non funziona, segnalalo.",
+  "Report a problem": "Segnala un problema"
 }

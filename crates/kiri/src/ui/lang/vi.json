@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Đặt lại về {pool}",
   "The default network moves on next restart.": "Mạng mặc định sẽ chuyển ở lần khởi động lại tới.",
   "Up to {n} {size} network.": "Tối đa {n} mạng {size}.",
-  "Up to {n} {size} networks.": "Tối đa {n} mạng {size}."
+  "Up to {n} {size} networks.": "Tối đa {n} mạng {size}.",
+  "Plugins": "Tiện ích",
+  "Closed beta": "Thử nghiệm kín",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Tiện ích đang trong giai đoạn thử nghiệm kín. Bật tùy chọn này để hiện Tiện ích trong Cài đặt và dùng các tiện ích đã cài. Nếu có lỗi, vui lòng báo lại.",
+  "Report a problem": "Báo cáo sự cố"
 }

@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Επαναφορά σε {pool}",
   "The default network moves on next restart.": "Το προεπιλεγμένο δίκτυο μετακινείται στην επόμενη επανεκκίνηση.",
   "Up to {n} {size} network.": "Έως {n} δίκτυο {size}.",
-  "Up to {n} {size} networks.": "Έως {n} δίκτυα {size}."
+  "Up to {n} {size} networks.": "Έως {n} δίκτυα {size}.",
+  "Plugins": "Πρόσθετα",
+  "Closed beta": "Κλειστή beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Τα πρόσθετα βρίσκονται σε κλειστή δοκιμή beta. Ενεργοποιήστε το για να εμφανίζονται τα Πρόσθετα στις Ρυθμίσεις και να χρησιμοποιείτε εγκατεστημένα πρόσθετα. Αν κάτι χαλάσει, αναφέρετέ το.",
+  "Report a problem": "Αναφορά προβλήματος"
 }

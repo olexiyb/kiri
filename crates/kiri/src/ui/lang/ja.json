@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool} にリセット",
   "The default network moves on next restart.": "デフォルトネットワークは次回の再起動時に移行されます。",
   "Up to {n} {size} network.": "{size}ネットワーク最大{n}個。",
-  "Up to {n} {size} networks.": "{size}ネットワーク最大{n}個。"
+  "Up to {n} {size} networks.": "{size}ネットワーク最大{n}個。",
+  "Plugins": "プラグイン",
+  "Closed beta": "クローズドベータ",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "プラグインはクローズドベータテスト中です。設定にプラグインを表示してインストール済みのプラグインを使うにはオンにしてください。不具合があればご報告ください。",
+  "Report a problem": "問題を報告"
 }

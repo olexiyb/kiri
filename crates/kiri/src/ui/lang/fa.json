@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "بازنشانی به {pool}",
   "The default network moves on next restart.": "شبکه پیش‌فرض در راه‌اندازی مجدد بعدی منتقل می‌شود.",
   "Up to {n} {size} network.": "تا {n} شبکه {size}.",
-  "Up to {n} {size} networks.": "تا {n} شبکه {size}."
+  "Up to {n} {size} networks.": "تا {n} شبکه {size}.",
+  "Plugins": "افزونه‌ها",
+  "Closed beta": "بتای بسته",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "افزونه‌ها در آزمایش بتای بسته هستند. برای نمایش افزونه‌ها در تنظیمات و استفاده از افزونه‌های نصب‌شده این گزینه را روشن کنید. اگر چیزی خراب شد، لطفاً گزارش دهید.",
+  "Report a problem": "گزارش مشکل"
 }

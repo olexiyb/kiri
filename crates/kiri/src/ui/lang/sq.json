@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Rikthe te {pool}",
   "The default network moves on next restart.": "Rrjeti i parazgjedhur zhvendoset në rinisjen tjetër.",
   "Up to {n} {size} network.": "Deri në {n} rrjet {size}.",
-  "Up to {n} {size} networks.": "Deri në {n} rrjete {size}."
+  "Up to {n} {size} networks.": "Deri në {n} rrjete {size}.",
+  "Plugins": "Shtojcat",
+  "Closed beta": "Beta e mbyllur",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Shtojcat janë në testim beta të mbyllur. Aktivizoje këtë për të shfaqur Shtojcat te Cilësimet dhe për të përdorur shtojcat e instaluara. Nëse diçka prishet, të lutem raportoje.",
+  "Report a problem": "Raporto një problem"
 }

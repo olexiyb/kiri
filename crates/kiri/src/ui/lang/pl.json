@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Przywróć {pool}",
   "The default network moves on next restart.": "Domyślna sieć zostanie przeniesiona przy następnym restarcie.",
   "Up to {n} {size} network.": "Do {n} sieci {size}.",
-  "Up to {n} {size} networks.": "Do {n} sieci {size}."
+  "Up to {n} {size} networks.": "Do {n} sieci {size}.",
+  "Plugins": "Wtyczki",
+  "Closed beta": "Zamknięta beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Wtyczki są w zamkniętych testach beta. Włącz to, aby pokazać Wtyczki w Ustawieniach i korzystać z zainstalowanych wtyczek. Jeśli coś przestanie działać, zgłoś to.",
+  "Report a problem": "Zgłoś problem"
 }

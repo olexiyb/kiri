@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool}కు రీసెట్ చేయండి",
   "The default network moves on next restart.": "తదుపరి రీస్టార్ట్‌లో డిఫాల్ట్ నెట్‌వర్క్ మారుతుంది.",
   "Up to {n} {size} network.": "గరిష్టంగా {n} {size} నెట్‌వర్క్.",
-  "Up to {n} {size} networks.": "గరిష్టంగా {n} {size} నెట్‌వర్క్‌లు."
+  "Up to {n} {size} networks.": "గరిష్టంగా {n} {size} నెట్‌వర్క్‌లు.",
+  "Plugins": "ప్లగిన్లు",
+  "Closed beta": "క్లోజ్డ్ బీటా",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "ప్లగిన్లు క్లోజ్డ్ బీటా పరీక్షలో ఉన్నాయి. సెట్టింగ్లలో ప్లగిన్లను చూపించడానికి మరియు ఇన్‌స్టాల్ చేసిన ప్లగిన్లను ఉపయోగించడానికి దీన్ని ఆన్ చేయండి. ఏదైనా పనిచేయకపోతే దయచేసి నివేదించండి.",
+  "Report a problem": "సమస్యను నివేదించండి"
 }

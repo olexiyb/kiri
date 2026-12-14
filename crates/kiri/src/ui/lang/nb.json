@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Tilbakestill til {pool}",
   "The default network moves on next restart.": "Standardnettverket flyttes ved neste omstart.",
   "Up to {n} {size} network.": "Opptil {n} {size}-nettverk.",
-  "Up to {n} {size} networks.": "Opptil {n} {size}-nettverk."
+  "Up to {n} {size} networks.": "Opptil {n} {size}-nettverk.",
+  "Plugins": "Tillegg",
+  "Closed beta": "Lukket beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Tillegg er i lukket betatesting. Slå på dette for å vise Tillegg i Innstillinger og bruke installerte tillegg. Hvis noe slutter å virke, meld fra.",
+  "Report a problem": "Rapporter et problem"
 }

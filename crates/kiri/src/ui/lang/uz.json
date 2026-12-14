@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool} ga tiklash",
   "The default network moves on next restart.": "Standart tarmoq keyingi qayta ishga tushirishda ko'chiriladi.",
   "Up to {n} {size} network.": "{n} tagacha {size} tarmoq.",
-  "Up to {n} {size} networks.": "{n} tagacha {size} tarmoq."
+  "Up to {n} {size} networks.": "{n} tagacha {size} tarmoq.",
+  "Plugins": "Plaginlar",
+  "Closed beta": "Yopiq beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Plaginlar yopiq beta sinovida. Sozlamalarda Plaginlarni koʻrsatish va oʻrnatilgan plaginlardan foydalanish uchun buni yoqing. Biror narsa ishlamay qolsa, xabar bering.",
+  "Report a problem": "Muammo haqida xabar berish"
 }

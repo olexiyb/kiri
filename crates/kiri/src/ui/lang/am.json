@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "ወደ {pool} ዳግም አስጀምር",
   "The default network moves on next restart.": "ነባሪው ኔትዎርክ በሚቀጥለው ዳግም ማስጀመር ይዛወራል።",
   "Up to {n} {size} network.": "እስከ {n} የ{size} ኔትዎርክ።",
-  "Up to {n} {size} networks.": "እስከ {n} የ{size} ኔትዎርኮች።"
+  "Up to {n} {size} networks.": "እስከ {n} የ{size} ኔትዎርኮች።",
+  "Plugins": "ተሰኪዎች",
+  "Closed beta": "ዝግ ቤታ",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "ተሰኪዎች በዝግ ቤታ ሙከራ ላይ ናቸው። በቅንብሮች ውስጥ ተሰኪዎችን ለማሳየት እና የተጫኑ ተሰኪዎችን ለመጠቀም ይህን ያብሩ። የሆነ ነገር ከተበላሸ እባክዎ ሪፖርት ያድርጉ።",
+  "Report a problem": "ችግር ሪፖርት አድርግ"
 }

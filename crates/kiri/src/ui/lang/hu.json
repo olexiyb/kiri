@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Visszaállítás erre: {pool}",
   "The default network moves on next restart.": "Az alapértelmezett hálózat a következő újraindításkor költözik át.",
   "Up to {n} {size} network.": "Legfeljebb {n} db {size} hálózat.",
-  "Up to {n} {size} networks.": "Legfeljebb {n} db {size} hálózat."
+  "Up to {n} {size} networks.": "Legfeljebb {n} db {size} hálózat.",
+  "Plugins": "Bővítmények",
+  "Closed beta": "Zárt béta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "A bővítmények zárt béta tesztelés alatt állnak. Kapcsold be ezt, hogy a Bővítmények megjelenjenek a Beállításokban és használd a telepített bővítményeket. Ha valami elromlik, kérjük jelezd.",
+  "Report a problem": "Probléma jelentése"
 }

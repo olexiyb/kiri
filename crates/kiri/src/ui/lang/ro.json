@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Resetează la {pool}",
   "The default network moves on next restart.": "Rețeaua implicită se mută la următoarea repornire.",
   "Up to {n} {size} network.": "Până la {n} rețea {size}.",
-  "Up to {n} {size} networks.": "Până la {n} rețele {size}."
+  "Up to {n} {size} networks.": "Până la {n} rețele {size}.",
+  "Plugins": "Pluginuri",
+  "Closed beta": "Beta închis",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Pluginurile sunt în testare beta închisă. Activează această opțiune pentru a afișa Pluginuri în Setări și a folosi pluginurile instalate. Dacă ceva nu funcționează, raportează problema.",
+  "Report a problem": "Raportează o problemă"
 }

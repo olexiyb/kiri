@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Скинути до {pool}",
   "The default network moves on next restart.": "Типова мережа переміститься під час наступного перезапуску.",
   "Up to {n} {size} network.": "До {n} мережі {size}.",
-  "Up to {n} {size} networks.": "До {n} мереж {size}."
+  "Up to {n} {size} networks.": "До {n} мереж {size}.",
+  "Plugins": "Плагіни",
+  "Closed beta": "Закрита бета",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Плагіни перебувають у закритому бета-тестуванні. Увімкніть це, щоб показувати Плагіни в Налаштуваннях і користуватися встановленими плагінами. Якщо щось зламається, повідомте про це.",
+  "Report a problem": "Повідомити про проблему"
 }

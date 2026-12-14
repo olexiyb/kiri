@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Վերակայել {pool}",
   "The default network moves on next restart.": "Լռելյայն ցանցը կտեղափոխվի հաջորդ վերագործարկման ժամանակ։",
   "Up to {n} {size} network.": "Մինչև {n} {size} ցանց։",
-  "Up to {n} {size} networks.": "Մինչև {n} {size} ցանց։"
+  "Up to {n} {size} networks.": "Մինչև {n} {size} ցանց։",
+  "Plugins": "Հավելվածներ",
+  "Closed beta": "Փակ բետա",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Հավելվածները փակ բետա փորձարկման փուլում են։ Միացրեք սա՝ Կարգավորումներում Հավելվածները ցուցադրելու և տեղադրվածները օգտագործելու համար։ Եթե ինչ-որ բան խափանվի, խնդրում ենք հաղորդել։",
+  "Report a problem": "Հաղորդել խնդրի մասին"
 }

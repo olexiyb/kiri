@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "{pool} मा रिसेट गर्नुहोस्",
   "The default network moves on next restart.": "डिफल्ट नेटवर्क अर्को रिस्टार्टमा सर्नेछ।",
   "Up to {n} {size} network.": "अधिकतम {n} वटा {size} नेटवर्क।",
-  "Up to {n} {size} networks.": "अधिकतम {n} वटा {size} नेटवर्कहरू।"
+  "Up to {n} {size} networks.": "अधिकतम {n} वटा {size} नेटवर्कहरू।",
+  "Plugins": "प्लगइनहरू",
+  "Closed beta": "बन्द बीटा",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "प्लगइनहरू बन्द बीटा परीक्षणमा छन्। सेटिङमा प्लगइनहरू देखाउन र स्थापना गरिएका प्लगइनहरू प्रयोग गर्न यसलाई अन गर्नुहोस्। केही बिग्रिएमा कृपया रिपोर्ट गर्नुहोस्।",
+  "Report a problem": "समस्या रिपोर्ट गर्नुहोस्"
 }

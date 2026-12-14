@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Сбросить на {pool}",
   "The default network moves on next restart.": "Сеть по умолчанию переедет при следующем перезапуске.",
   "Up to {n} {size} network.": "До {n} сети {size}.",
-  "Up to {n} {size} networks.": "До {n} сетей {size}."
+  "Up to {n} {size} networks.": "До {n} сетей {size}.",
+  "Plugins": "Плагины",
+  "Closed beta": "Закрытая бета",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Плагины находятся в закрытом бета-тестировании. Включите этот параметр, чтобы показать Плагины в Настройках и использовать установленные плагины. Если что-то сломается, сообщите нам.",
+  "Report a problem": "Сообщить о проблеме"
 }

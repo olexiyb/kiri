@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Restableix a {pool}",
   "The default network moves on next restart.": "La xarxa predeterminada es mourà en el proper reinici.",
   "Up to {n} {size} network.": "Fins a {n} xarxa {size}.",
-  "Up to {n} {size} networks.": "Fins a {n} xarxes {size}."
+  "Up to {n} {size} networks.": "Fins a {n} xarxes {size}.",
+  "Plugins": "Connectors",
+  "Closed beta": "Beta tancada",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Els connectors estan en proves beta tancades. Activa això per mostrar Connectors a Configuració i fer servir els connectors instal·lats. Si alguna cosa falla, informa-ho.",
+  "Report a problem": "Informa d'un problema"
 }

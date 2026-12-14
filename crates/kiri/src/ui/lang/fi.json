@@ -2140,5 +2140,9 @@
   "Reset to {pool}": "Palauta arvoon {pool}",
   "The default network moves on next restart.": "Oletusverkko siirtyy seuraavassa uudelleenkäynnistyksessä.",
   "Up to {n} {size} network.": "Enintään {n} {size}-verkko.",
-  "Up to {n} {size} networks.": "Enintään {n} {size}-verkkoa."
+  "Up to {n} {size} networks.": "Enintään {n} {size}-verkkoa.",
+  "Plugins": "Laajennukset",
+  "Closed beta": "Suljettu beta",
+  "Plugins are in closed beta testing. Turn this on to show Plugins in Settings and use installed plugins. If anything breaks, please report it.": "Laajennukset ovat suljetussa betatestauksessa. Ota tämä käyttöön, jotta Laajennukset näkyvät asetuksissa ja asennetut laajennukset toimivat. Jos jokin rikkoutuu, ilmoita siitä.",
+  "Report a problem": "Ilmoita ongelmasta"
 }
